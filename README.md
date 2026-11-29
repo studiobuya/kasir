@@ -1,3 +1,5 @@
+<img width="1366" height="648" alt="Kasir" src="https://github.com/user-attachments/assets/379d5525-7a9c-471e-86fd-1ce1add38c01" />
+
 # ASSA Restaurant POS
 
 Aplikasi kasir (*Point of Sale*) dan manajemen operasional restoran berbasis web yang dibuat oleh **studiobuya**. Seluruh tampilan, logika aplikasi, dan styling dikemas dalam satu file HTML mandiri (`kasir.html`) tanpa membutuhkan backend atau database eksternal. Data disimpan langsung di browser menggunakan `localStorage`.
