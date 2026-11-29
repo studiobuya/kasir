@@ -69,8 +69,9 @@ Aplikasi ini tidak memerlukan proses instalasi atau *build*.
 ## Struktur File
 
 ```text
-├── kasir.html    # Kode utama aplikasi (HTML, CSS, dan JavaScript)
-└── README.md     # Dokumentasi repositori
+├── papaninvestigasi.html    # Kode utama aplikasi (HTML, CSS, dan JavaScript)
+├── LICENSE                  # Teks lisensi MIT
+└── README.md                # Dokumentasi repositori
 ```
 
 ## Catatan Penyimpanan Data
